@@ -4,6 +4,18 @@ Kumpulan sertifikat pembelajaran saya di bidang Data Analysis, Data Science, dan
 
 ---
 
+## Dicoding
+
+| Sertifikat | Tanggal | Credential ID | File |
+|---|---|---|---|
+| Belajar Fundamental Analisis Data | 24 Nov 2026 | [KEXLM7KQRZG2](https://www.dicoding.com/certificates/KEXLM7KQRZG2) | [Lihat](dicoding/sertifikat_course_555_2656245_241126151238.pdf) |
+
+Proyek akhir kelas ini: [E-Commerce Data Analysis & Dashboard](https://github.com/Dikaisa/ecommerce-data-analysis)
+
+<a href="dicoding/sertifikat_course_555_2656245_241126151238.pdf"><img src="dicoding/dicoding-fundamental-analisis-data.png" width="300"></a>
+
+---
+
 ## Kaggle Learn
 
 | Sertifikat | Tanggal | File |
